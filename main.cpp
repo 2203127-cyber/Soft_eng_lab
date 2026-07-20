@@ -10,7 +10,10 @@ int add(int a, int b)
 int main()
 {
     cout << "Hello World!" << endl;
-    cout << "10 + 20 = " << add(10, 20) << endl;
+
+    int result = add(10, 20);
+
+    cout << "10 + 20 = " << result << endl;
 
     return 0;
 }
